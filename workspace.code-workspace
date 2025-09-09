@@ -1,0 +1,10 @@
+{
+	"folders": [],
+	"settings": {
+		"files.associations": {
+			".fantomasignore": "ignore",
+			"iostream": "cpp"
+		},
+		"liveServer.settings.multiRootWorkspaceName": "project"
+	}
+}
